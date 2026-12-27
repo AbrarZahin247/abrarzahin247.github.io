@@ -1,6 +1,6 @@
-# 🌟 **Md. Abrar Zahin - Portfolio Website**  
+# 🌟 **Md Abrar Zahin - Portfolio Website**  
 
-This repository contains the source code for **Md. Abrar Zahin's personal portfolio website**.  
+This repository contains the source code for **Md Abrar Zahin's personal portfolio website**.  
 
 The website showcases:  
 - 🎓 **Academic Background**  
